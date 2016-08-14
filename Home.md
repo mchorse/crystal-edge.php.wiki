@@ -5,7 +5,7 @@ written in PHP! This wiki explains how to use Crystal Edge.
 
 Even though Crystal Edge is a small PHP library, it introduces some key concepts:
 
-### `Extract` interface
+### Extract interface
 
 Extract – an interface which responsible for extracting data from a source like 
 file system, data base, cache, array or from whatever source your want to extract 
@@ -13,7 +13,7 @@ the data.
   
 There's `FileSystemExtract` implementation provided with Crystal Edge.
 
-### `Export` interface
+### Export interface
 
 Export – an interface which responsible for exporting site to some destination 
 like file system, ZIP archive, single PHP file or to whatever you want your 
@@ -21,7 +21,7 @@ site to export.
   
 There's `FileSystemExport` implementation provided with Crystal Edge.
 
-### `Site` class
+### Site class
 
 Site – a class which stores extracted data and provide filter mechanism which 
 allows you to manipulate extracted data in any way you want.
