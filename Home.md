@@ -8,7 +8,7 @@ Even though Crystal Edge is a small PHP library, it introduces some key concepts
 ### `Extract` interface
 
 Extract – an interface which responsible for extracting data from a source like 
-file system, data base, caching server, array or from whatever your want to extract 
+file system, data base, cache, array or from whatever source your want to extract 
 the data.
   
 There's `FileSystemExtract` implementation provided with Crystal Edge.
