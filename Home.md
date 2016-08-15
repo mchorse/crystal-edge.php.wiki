@@ -21,6 +21,9 @@ site to export.
   
 There's `FileSystemExport` implementation provided with Crystal Edge.
 
+You can also pass a `Logger` implementation to `export` method to get 
+logging of the exporting process.
+
 #### Site class
 
 Site – a class which stores extracted data and provide filter mechanism which 
